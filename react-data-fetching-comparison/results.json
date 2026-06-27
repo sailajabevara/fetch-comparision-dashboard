@@ -1,0 +1,52 @@
+{
+  "deduplication": {
+    "useEffect": {
+      "requests": 3
+    },
+    "reactQuery": {
+      "requests": 1
+    },
+    "swr": {
+      "requests": 1
+    }
+  },
+  "windowFocusRefetch": {
+    "useEffect": {
+      "builtIn": false
+    },
+    "reactQuery": {
+      "builtIn": true
+    },
+    "swr": {
+      "builtIn": true
+    }
+  },
+  "autoRetry": {
+    "useEffect": {
+      "builtIn": false
+    },
+    "reactQuery": {
+      "builtIn": true,
+      "attempts": 3
+    },
+    "swr": {
+      "builtIn": true
+    }
+  },
+  "optimisticUpdates": {
+    "useEffect": {
+      "builtIn": false
+    },
+    "reactQuery": {
+      "builtIn": true
+    },
+    "swr": {
+      "builtIn": false
+    }
+  },
+  "secondVisitLoadTimeMs": {
+    "useEffect": 620,
+    "reactQuery": 15,
+    "swr": 45
+  }
+}
